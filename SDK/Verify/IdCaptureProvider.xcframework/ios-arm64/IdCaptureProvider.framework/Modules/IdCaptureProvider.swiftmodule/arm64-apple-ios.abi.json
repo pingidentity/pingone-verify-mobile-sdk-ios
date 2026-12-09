@@ -125,45 +125,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "IdCaptureProviderContract",
-            "printedName": "IdCaptureProviderContract",
-            "usr": "s:13NeoInterfaces25IdCaptureProviderContractP",
-            "mangledName": "$s13NeoInterfaces25IdCaptureProviderContractP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -174,10 +139,31 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "IdCaptureProviderContract",
+            "printedName": "IdCaptureProviderContract",
+            "usr": "s:13NeoInterfaces25IdCaptureProviderContractP",
+            "mangledName": "$s13NeoInterfaces25IdCaptureProviderContractP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -188,10 +174,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -351,17 +351,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -877,6 +877,13 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "IdCaptureViewModelContract",
+            "printedName": "IdCaptureViewModelContract",
+            "usr": "s:13NeoInterfaces26IdCaptureViewModelContractP",
+            "mangledName": "$s13NeoInterfaces26IdCaptureViewModelContractP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
@@ -888,13 +895,6 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "IdCaptureViewModelContract",
-            "printedName": "IdCaptureViewModelContract",
-            "usr": "s:13NeoInterfaces26IdCaptureViewModelContractP",
-            "mangledName": "$s13NeoInterfaces26IdCaptureViewModelContractP"
           }
         ]
       },
@@ -1036,20 +1036,6 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
@@ -1061,6 +1047,20 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       }
@@ -1069,42 +1069,42 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/IdCaptureProvider\/IdCapture\/IdCaptureProviders.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/IdCaptureProvider\/IdCapture\/IdCaptureProviders.swift",
       "kind": "StringLiteral",
-      "offset": 1777,
+      "offset": 2631,
       "length": 16,
       "value": "\"MB_license_key\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/IdCaptureProvider\/IdCapture\/IdCaptureProviders.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/IdCaptureProvider\/IdCapture\/IdCaptureProviders.swift",
       "kind": "StringLiteral",
-      "offset": 1828,
+      "offset": 2682,
       "length": 43,
       "value": "\"com.pingidentity.sdk.pingoneverify.sample\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/IdCaptureProvider\/IdCapture\/IdCaptureProviders.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/IdCaptureProvider\/IdCapture\/IdCaptureProviders.swift",
       "kind": "StringLiteral",
-      "offset": 1908,
+      "offset": 2762,
       "length": 10,
       "value": "\"8002.0.2\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/IdCaptureProvider\/IdCapture\/IdCaptureProviders.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/IdCaptureProvider\/IdCapture\/IdCaptureProviders.swift",
       "kind": "StringLiteral",
-      "offset": 1967,
+      "offset": 2821,
       "length": 29,
       "value": "\"BlinkIDResourceCacheVersion\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/IdCaptureProvider\/IdCapture\/ResultSanitizer.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/IdCaptureProvider\/IdCapture\/ResultSanitizer.swift",
       "kind": "Array",
       "offset": 2148,
       "length": 116,
       "value": "[\"documentImage\", \"faceImage\", \"inputImage\", \"signatureImage\", \"barcodeInputImage\", \"barcodeInputImageScanningSide\"]"
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/IdCaptureProvider\/IdCapture\/ResultSanitizer.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/IdCaptureProvider\/IdCapture\/ResultSanitizer.swift",
       "kind": "StringLiteral",
       "offset": 2438,
       "length": 5,

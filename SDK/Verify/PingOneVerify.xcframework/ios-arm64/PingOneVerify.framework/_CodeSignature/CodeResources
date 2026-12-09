@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/PingOneVerify-Swift.h</key>
 		<data>
-		wEMbbghRBxEfLgpoGjk40rnIgpY=
+		kzg64qTiTt6fC9wUXtK1lZUw0+o=
 		</data>
 		<key>Headers/PingOneVerify.h</key>
 		<data>
@@ -14,31 +14,31 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		gFRUNZOXIGiT7LqqEkPUBq0ZDfk=
+		hoAFNd/OJ3UycyUpdDMkMC0+WXQ=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		E4b7Jj2h20/lxCrUr6bhpZ82pvU=
+		3rNSvT8IAR+zF3Qdq/YqCwYiWM0=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		t0sTYMDxr6/W+4lyIpk9oAKB0aw=
+		CfTD8NvXRJoq1f2CsoZ6NivExbE=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		ewp7X9uv7dk6ASRXnBg0csLfprw=
+		1102VlMK0is6Z+FmNhH4kJ5Xbao=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		t0sTYMDxr6/W+4lyIpk9oAKB0aw=
+		CfTD8NvXRJoq1f2CsoZ6NivExbE=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		UtbhT2lCv9WgZ7nMCwYdi3Y1RsM=
+		P+QMSAnWO1iD1/wluaJNM2kJwPQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		3SBcegosNeEcUU/kBDYOrYH+x4I=
+		30qqtKe9NkJZ3M+bGBngP5IEdyk=
 		</data>
 		<key>license.key</key>
 		<data>
@@ -51,7 +51,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JzjCR+H4RIMnRf2khm94pFDwEi8FZMJaViZlaxvoM90=
+			l51G8+fhnoNNU4jIfYYnh9LjDoqu1QtWeVLLbHjRvVI=
 			</data>
 		</dict>
 		<key>Headers/PingOneVerify.h</key>
@@ -65,42 +65,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ImRNvfcJNXnciJ7Sz3wZ2NT8CPyAMsKauD0nPbtUVjU=
+			POAjlGxvwitpnTsdPw0uGkBFIzS1y2yXyqhFZyXLdZQ=
 			</data>
 		</dict>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nvRI1ymQHwN+JtJ4rGaRBy539Szs70xftCnwnRK708g=
+			9dyr2ARNouIjVtLMQ4aIt9XF/sFfIMPrU05dd2Tdq3c=
 			</data>
 		</dict>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sesoZKRPvQs0dFJLXe/RybTETUBrq2RbBoJxEzvuG9o=
+			+d0TtoSnvRJ1HvCNJZSkZ8ufMoy9+WoGES8uB454gVg=
 			</data>
 		</dict>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nvRI1ymQHwN+JtJ4rGaRBy539Szs70xftCnwnRK708g=
+			9dyr2ARNouIjVtLMQ4aIt9XF/sFfIMPrU05dd2Tdq3c=
 			</data>
 		</dict>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dTVn5w/KmcSW9aqD8noflTtdBZr8V9H/hySQ5vijLgM=
+			k2a67PuxI7QGZrWSGU+xe6D9EFX9wXxjhl6C4j+Bg6A=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LuSB9rRWrZb8TO1wf3Mb7WiKowNa9fMkQ5ohuTyEMvw=
+			NFks9SPzabbgkHeiT8IH8MbL1gz1xuF+VRK5zMEY/Xs=
 			</data>
 		</dict>
 		<key>license.key</key>

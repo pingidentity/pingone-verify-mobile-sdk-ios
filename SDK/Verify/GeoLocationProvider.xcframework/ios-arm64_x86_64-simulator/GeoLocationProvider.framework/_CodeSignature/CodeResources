@@ -10,47 +10,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		d/BWimW0YSf9//Rcu6I3wMFcqJ4=
+		p6ARIB7Dn6wh/IisBUJwShX1ktk=
 		</data>
 		<key>Modules/GeoLocationProvider.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		neF6cuacCV/HpGiUSFujF8FAUBY=
+		UkzyR1Yc0spdq2iYMk9NecMJqMQ=
 		</data>
 		<key>Modules/GeoLocationProvider.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		5XA9ZS9byEwzI1MufVBh73iZSFM=
+		YA58DUVe8P7cekmsy4/TXSi/XoQ=
 		</data>
 		<key>Modules/GeoLocationProvider.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		etC49pmL61tHFd77yMUy7YYl8OY=
+		BUxD2onuM0ACylL572E5YuBK8Dk=
 		</data>
 		<key>Modules/GeoLocationProvider.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		5XA9ZS9byEwzI1MufVBh73iZSFM=
+		YA58DUVe8P7cekmsy4/TXSi/XoQ=
 		</data>
 		<key>Modules/GeoLocationProvider.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		eO0h/EyTJoROUE96EvxoywJB6jc=
+		P5xblp/we0HZswUp9qimxTLoYh8=
 		</data>
 		<key>Modules/GeoLocationProvider.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		neF6cuacCV/HpGiUSFujF8FAUBY=
+		UkzyR1Yc0spdq2iYMk9NecMJqMQ=
 		</data>
 		<key>Modules/GeoLocationProvider.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		YmMjN+p//bkC5XVZfrOcSvvsfuw=
+		LjlE58VJ0xoPqfQOPcIoZSyGRFk=
 		</data>
 		<key>Modules/GeoLocationProvider.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		WYNymP+CKCZl7nKlahwWZkgfrac=
+		VuFFCbD2Lpe6PAIyerkBW2VbSC8=
 		</data>
 		<key>Modules/GeoLocationProvider.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		YmMjN+p//bkC5XVZfrOcSvvsfuw=
+		LjlE58VJ0xoPqfQOPcIoZSyGRFk=
 		</data>
 		<key>Modules/GeoLocationProvider.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		NRc3zQ0a31wDMqUo9o8ZbMcAmG8=
+		KhfEPnJrYFZmnpHJ7G0QqUmh/2Q=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,70 +70,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			o9KGXJ8/e82VvqQL0lv/98qee5Gs0yoCcj8bv+6xdjU=
+			h28mBf2yBGJ1xhxspJ0Y48ZSxQkLP76viHhgudBI6P0=
 			</data>
 		</dict>
 		<key>Modules/GeoLocationProvider.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aEmb+yDzMMNMiekUKO8f37OiaIHXkUN4MbmKmPLvuXQ=
+			pRIR5PyEpL5l7NVTCPjThNtZgdTPpBLoQTohUrilDvk=
 			</data>
 		</dict>
 		<key>Modules/GeoLocationProvider.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GLg9Z6Xlb8FjL3Gl14fVQb9WZtWOyxaJoTiku2//MSA=
+			ok0yVbIjMlwqwXibPcbPxSPIWGX1CKWNaVivGgQgss8=
 			</data>
 		</dict>
 		<key>Modules/GeoLocationProvider.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aEmb+yDzMMNMiekUKO8f37OiaIHXkUN4MbmKmPLvuXQ=
+			pRIR5PyEpL5l7NVTCPjThNtZgdTPpBLoQTohUrilDvk=
 			</data>
 		</dict>
 		<key>Modules/GeoLocationProvider.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vaEj5xZClnSFWlzNfUT9gaiXj0+T7v8Xr3siv0y+8PI=
+			402xqbB1hZ892NiSD/3XfcNgI6KTnq5WoLtZK4pd/Jk=
 			</data>
 		</dict>
 		<key>Modules/GeoLocationProvider.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			o9KGXJ8/e82VvqQL0lv/98qee5Gs0yoCcj8bv+6xdjU=
+			h28mBf2yBGJ1xhxspJ0Y48ZSxQkLP76viHhgudBI6P0=
 			</data>
 		</dict>
 		<key>Modules/GeoLocationProvider.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JMuNr4HfWoIkMBGyhcf11oQHrhoTj7ZFTCw6tcQN+Js=
+			ZQl5St16DAUNHJ0CcG1VwD8WnV1p44lsaqhxDqYRArI=
 			</data>
 		</dict>
 		<key>Modules/GeoLocationProvider.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rxs5RZTVrhH4xzI0bQ9xfzm5bjI27XQ0TYFA4bNT1yk=
+			KOazbUcemOqKKcVr8VVzXyY8+Zn0/Wg0Tp08pim5pVI=
 			</data>
 		</dict>
 		<key>Modules/GeoLocationProvider.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JMuNr4HfWoIkMBGyhcf11oQHrhoTj7ZFTCw6tcQN+Js=
+			ZQl5St16DAUNHJ0CcG1VwD8WnV1p44lsaqhxDqYRArI=
 			</data>
 		</dict>
 		<key>Modules/GeoLocationProvider.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			H//X1ljRTLRMh3AmID/SmB6upbrin2zfX0moNW/BLUk=
+			1oQ28JCDAc51iTvSmFJWvemIGN3bFwBTeBb4SiDG9uc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

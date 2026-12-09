@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2 effective-5.10 (swiftlang-6.2.0.19.9 clang-1700.3.19.1)
-// swift-module-flags: -target arm64-apple-ios16.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name NeoInterfaces
-// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2
+// swift-compiler-version: Apple Swift version 6.3.3 effective-5.10 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
+// swift-module-flags: -target arm64-apple-ios16.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name NeoInterfaces
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.3
 import Foundation
 @_exported import NeoInterfaces
 import Swift
@@ -10,12 +10,8 @@ import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
 public protocol LanguagePackProviderContract : AnyObject {
-  #if compiler(>=5.3) && $NonescapableTypes
   init(url: Swift.String, code: Swift.String, completion: (((any Swift.Error)?) -> Swift.Void)?)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   func getStringForkey(_ key: Swift.String, bundle: Foundation.Bundle?, defaultValue: Swift.String) -> Swift.String
-  #endif
 }
 public protocol GeoLocationProviderContract : AnyObject {
   func requestCurrentLocation()
@@ -24,18 +20,14 @@ public protocol GeoLocationProviderContract : AnyObject {
 }
 public protocol GeoLocationProviderListener : AnyObject {
   func onGeoLocationCaptured(locations: NeoInterfaces.GeolocationCoordinates)
-  #if compiler(>=5.3) && $NonescapableTypes
   func requestFailedWithError(_ error: (any Swift.Error)?)
-  #endif
   func onLocationRequestStarted()
 }
 public protocol IdCaptureProviderContract : AnyObject {
   func startCapture(from viewController: UIKit.UIViewController, configuration: NeoInterfaces.ProviderConfiguration, listener: any NeoInterfaces.IdCaptureProviderListener)
 }
 public protocol IdCaptureProviderListener : AnyObject {
-  #if compiler(>=5.3) && $NonescapableTypes
   func onIdCaptured(result: [Swift.String : Swift.String], viewModel: Swift.AnyObject?)
-  #endif
   func onIdCaptureError(error: any Swift.Error)
   func onIdCaptureCancelled()
 }
@@ -91,21 +83,13 @@ public enum DocumentClass : Swift.String, Swift.CaseIterable, Swift.Codable {
   public static func getDocumentClassFrom(codingKey: NeoInterfaces.DocumentClass.CodingKeys) -> NeoInterfaces.DocumentClass
   public enum CodingKeys : Swift.String, Swift.CodingKey {
     case selfie, driverLicense, passport, governmentId, phone, email, otp, other, geoLocation, nfc
-    #if compiler(>=5.3) && $NonescapableTypes
     public init?(rawValue: Swift.String)
-    #endif
-    #if compiler(>=5.3) && $NonescapableTypes
     public init?(stringValue: Swift.String)
-    #endif
-    #if compiler(>=5.3) && $NonescapableTypes
     public init?(intValue: Swift.Int)
-    #endif
     public typealias RawValue = Swift.String
-    #if compiler(>=5.3) && $NonescapableTypes
     public var intValue: Swift.Int? {
       get
     }
-    #endif
     public var rawValue: Swift.String {
       get
     }
@@ -113,9 +97,7 @@ public enum DocumentClass : Swift.String, Swift.CaseIterable, Swift.Codable {
       get
     }
   }
-  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.String)
-  #endif
   public typealias AllCases = [NeoInterfaces.DocumentClass]
   public typealias RawValue = Swift.String
   nonisolated public static var allCases: [NeoInterfaces.DocumentClass] {
@@ -176,9 +158,7 @@ public enum DocumentKeys : Swift.String {
   case OCR_DATA_FRONT
   case OCR_DATA_BACK
   case IAD_PAYLOAD
-  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.String)
-  #endif
   public typealias RawValue = Swift.String
   public var rawValue: Swift.String {
     get
@@ -187,15 +167,11 @@ public enum DocumentKeys : Swift.String {
 public enum PayloadSize : Swift.Int {
   case small
   case normal
-  #if compiler(>=5.3) && $NonescapableTypes
   public init(value: Swift.String?)
-  #endif
   public static var `default`: NeoInterfaces.PayloadSize {
     get
   }
-  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
-  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
@@ -214,11 +190,9 @@ public enum DocumentCaptureError : Swift.Error {
   case cannotProcessImage(_: Swift.String)
 }
 extension NeoInterfaces.DocumentCaptureError : Foundation.LocalizedError {
-  #if compiler(>=5.3) && $NonescapableTypes
   public var errorDescription: Swift.String? {
     get
   }
-  #endif
 }
 extension NeoInterfaces.DocumentCaptureError : Swift.Equatable {
   public static func == (lhs: NeoInterfaces.DocumentCaptureError, rhs: NeoInterfaces.DocumentCaptureError) -> Swift.Bool
@@ -227,9 +201,7 @@ public class ProviderLicense : Swift.Codable {
   final public let name: Swift.String?
   final public let version: Swift.String?
   final public let key: Swift.String
-  #if compiler(>=5.3) && $NonescapableTypes
   public init(name: Swift.String? = nil, version: Swift.String? = nil, key: Swift.String)
-  #endif
   required public init(from decoder: any Swift.Decoder) throws
   public func getName() -> Swift.String
   public func getVersion() -> Swift.String
@@ -241,18 +213,12 @@ public class Requirements : Swift.Decodable {
   public init()
   required public init(from decoder: any Swift.Decoder) throws
   public func hasRequirements() -> Swift.Bool
-  #if compiler(>=5.3) && $NonescapableTypes
   public func getValue() -> Swift.String?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   public func getOptions() -> [Swift.String]?
-  #endif
   @objc deinit
 }
 public protocol LicenseProviderContract {
-  #if compiler(>=5.3) && $NonescapableTypes
   func getLicenseFor(sdkIdentifier: Swift.String, sdkVersion: Swift.String) -> NeoInterfaces.ProviderLicense?
-  #endif
 }
 public protocol RequirementsProtocol : AnyObject {
   var requirementsValue: NeoInterfaces.Requirements { get set }
@@ -263,13 +229,21 @@ open class DocumentCaptureSettings {
   public var isAuthflow: Swift.Bool
   public var isRetry: Swift.Bool
   public var payloadSize: NeoInterfaces.PayloadSize
+  public var redactionMode: NeoInterfaces.CaptureRedactionMode
   public var collectionOptions: [NeoInterfaces.CaptureCollectionOption]?
   public var collectionSessions: [NeoInterfaces.CaptureCollectionSession]?
   public var themeColors: NeoInterfaces.CaptureThemeColors?
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init(documentType: NeoInterfaces.DocumentClass, optional: Swift.Bool = false, isAuthflow: Swift.Bool = false, isRetry: Swift.Bool = false, payloadSize: NeoInterfaces.PayloadSize = .default, collectionOptions: [NeoInterfaces.CaptureCollectionOption]? = nil, collectionSessions: [NeoInterfaces.CaptureCollectionSession]? = nil, themeColors: NeoInterfaces.CaptureThemeColors? = nil)
-  #endif
+  public init(documentType: NeoInterfaces.DocumentClass, optional: Swift.Bool = false, isAuthflow: Swift.Bool = false, isRetry: Swift.Bool = false, payloadSize: NeoInterfaces.PayloadSize = .default, redactionMode: NeoInterfaces.CaptureRedactionMode = .none, collectionOptions: [NeoInterfaces.CaptureCollectionOption]? = nil, collectionSessions: [NeoInterfaces.CaptureCollectionSession]? = nil, themeColors: NeoInterfaces.CaptureThemeColors? = nil)
   @objc deinit
+}
+public enum CaptureRedactionMode : Swift.Int {
+  case none
+  case vendorDefault
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
 }
 extension UIKit.UIAccessibility {
   public static func announceCaptureGuidance(_ message: Swift.String)
@@ -283,25 +257,19 @@ public struct CaptureCollectionOption {
   public let type: Swift.String?
   public let identifier: Swift.String?
   public let requiresSession: Swift.Bool?
-  #if compiler(>=5.3) && $NonescapableTypes
   public init(text: NeoInterfaces.CaptureCollectionOptionText?, image: Swift.String?, type: Swift.String?, identifier: Swift.String?, requiresSession: Swift.Bool?)
-  #endif
 }
 public struct CaptureCollectionOptionText {
   public let languagePackKey: Swift.String?
   public let defaultText: Swift.String?
-  #if compiler(>=5.3) && $NonescapableTypes
   public init(languagePackKey: Swift.String?, defaultText: Swift.String?)
-  #endif
 }
 public struct CaptureCollectionSession {
   public let type: Swift.String?
   public let identifier: Swift.String?
   public let dcApiRequest: [Swift.String : Swift.String]?
   public let redirectUrl: Swift.String?
-  #if compiler(>=5.3) && $NonescapableTypes
   public init(type: Swift.String?, identifier: Swift.String?, dcApiRequest: [Swift.String : Swift.String]?, redirectUrl: Swift.String?)
-  #endif
 }
 public protocol NfcCaptureProviderContract : AnyObject {
   func startCapture(from viewController: UIKit.UIViewController, configuration: NeoInterfaces.ProviderConfiguration, listener: any NeoInterfaces.NfcCaptureProviderListener)
@@ -316,26 +284,18 @@ open class ProviderConfiguration {
   public var settings: NeoInterfaces.DocumentCaptureSettings? {
     get
   }
-  #if compiler(>=5.3) && $NonescapableTypes
   public func update(settings: NeoInterfaces.DocumentCaptureSettings?)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   public init(settings: NeoInterfaces.DocumentCaptureSettings? = nil)
-  #endif
   @objc deinit
 }
 final public class SelfieProviderConfiguration : NeoInterfaces.ProviderConfiguration {
   final public let licenseKey: Swift.String
-  #if compiler(>=5.3) && $NonescapableTypes
   public init(licenseKey: Swift.String, settings: NeoInterfaces.DocumentCaptureSettings? = nil)
-  #endif
   @objc deinit
 }
 final public class IdProviderConfiguration : NeoInterfaces.ProviderConfiguration {
   final public let licenseKey: Swift.String
-  #if compiler(>=5.3) && $NonescapableTypes
   public init(licenseKey: Swift.String, settings: NeoInterfaces.DocumentCaptureSettings? = nil)
-  #endif
   @objc deinit
 }
 final public class NfcProviderConfiguration : NeoInterfaces.ProviderConfiguration {
@@ -362,12 +322,8 @@ final public class NfcProviderConfiguration : NeoInterfaces.ProviderConfiguratio
   final public var mrzDocumentType: Swift.String? {
     get
   }
-  #if compiler(>=5.3) && $NonescapableTypes
   public init(accessToken: Swift.String, expiresAt: Swift.String, baseUrl: Swift.String, transactionId: Swift.String, languageCode: Swift.String? = nil, mrzDocumentNumber: Swift.String?, mrzDateOfBirth: Swift.String?, mrzDateOfExpiry: Swift.String?, mrzDocumentCode: Swift.String?, mrzIssuingCountry: Swift.String?, mrzDocumentType: Swift.String?, settings: NeoInterfaces.DocumentCaptureSettings? = nil)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
   final public func update(mrzDocumentNumber: Swift.String?, mrzDateOfBirth: Swift.String?, mrzDateOfExpiry: Swift.String?, mrzDocumentCode: Swift.String?, mrzIssuingCountry: Swift.String?, mrzDocumentType: Swift.String?)
-  #endif
   @objc deinit
 }
 public struct CaptureThemeColors {
@@ -380,9 +336,7 @@ public struct CaptureThemeColors {
   public let secondaryButtonColor: UIKit.UIColor?
   public let secondaryButtonTextColor: UIKit.UIColor?
   public let secondaryButtonBorderColor: UIKit.UIColor?
-  #if compiler(>=5.3) && $NonescapableTypes
   public init(backgroundColor: UIKit.UIColor? = nil, textColor: UIKit.UIColor? = nil, titleTextColor: UIKit.UIColor? = nil, primaryButtonColor: UIKit.UIColor? = nil, primaryButtonTextColor: UIKit.UIColor? = nil, primaryButtonBorderColor: UIKit.UIColor? = nil, secondaryButtonColor: UIKit.UIColor? = nil, secondaryButtonTextColor: UIKit.UIColor? = nil, secondaryButtonBorderColor: UIKit.UIColor? = nil)
-  #endif
 }
 extension NeoInterfaces.LocationPermissionStatus : Swift.Equatable {}
 extension NeoInterfaces.LocationPermissionStatus : Swift.Hashable {}
@@ -398,3 +352,6 @@ extension NeoInterfaces.DocumentKeys : Swift.RawRepresentable {}
 extension NeoInterfaces.PayloadSize : Swift.Equatable {}
 extension NeoInterfaces.PayloadSize : Swift.Hashable {}
 extension NeoInterfaces.PayloadSize : Swift.RawRepresentable {}
+extension NeoInterfaces.CaptureRedactionMode : Swift.Equatable {}
+extension NeoInterfaces.CaptureRedactionMode : Swift.Hashable {}
+extension NeoInterfaces.CaptureRedactionMode : Swift.RawRepresentable {}

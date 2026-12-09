@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/PingOneVerify-Swift.h</key>
 		<data>
-		Hd3s6wsUKeKAWqRdmm9ZNs5EICQ=
+		punx2a8KctuTREo//STetwB5WNk=
 		</data>
 		<key>Headers/PingOneVerify.h</key>
 		<data>
@@ -14,51 +14,51 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		xEvTpaHggBDl+sY2N6ZRKvpU/XU=
+		cMbTtPWkjh/Ks59fcEm2mtpjmkQ=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		E4b7Jj2h20/lxCrUr6bhpZ82pvU=
+		3rNSvT8IAR+zF3Qdq/YqCwYiWM0=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		4HMr/XMhA6Y7rUzphPWYze7wSQs=
+		DDckXDq/tCBaNe+9AOJBSA0ldVY=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		NVSfO4qUCzUeX17yPCJn9qLrydQ=
+		ZwBCDpTo+GyRwC7xyYDKDg23iH4=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		4HMr/XMhA6Y7rUzphPWYze7wSQs=
+		DDckXDq/tCBaNe+9AOJBSA0ldVY=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		iNwwCDV+ufhS/VYMRSLySFuNbrY=
+		ps32336q1IzAoQA15t5zxRQE/kM=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		E4b7Jj2h20/lxCrUr6bhpZ82pvU=
+		3rNSvT8IAR+zF3Qdq/YqCwYiWM0=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ndYULY0STQ0UHNndDHukw1G5n+4=
+		v5Sh9bRbV92pMD/64Os6NgICiZk=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		vej0v3P7DP0VB73Vk7w0Woiad10=
+		scB6goiFCp6J2W6OtzywYtRjjNc=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ndYULY0STQ0UHNndDHukw1G5n+4=
+		v5Sh9bRbV92pMD/64Os6NgICiZk=
 		</data>
 		<key>Modules/PingOneVerify.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		J9zwMBRIJsR2RgxYGM6esm2XiOM=
+		1PYQeZtwgEHUfZJ4G3/5zhpnd4c=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		3SBcegosNeEcUU/kBDYOrYH+x4I=
+		30qqtKe9NkJZ3M+bGBngP5IEdyk=
 		</data>
 		<key>license.key</key>
 		<data>
@@ -71,7 +71,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fEvU/tPtREKhKzuMHsGNYRmg+WCl8tZ7LtIbk5p9JwA=
+			LRS+bD+9RYBu5DA+WQV7pd7qBlurDjaXipP7AcZ4I5Y=
 			</data>
 		</dict>
 		<key>Headers/PingOneVerify.h</key>
@@ -85,77 +85,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ImRNvfcJNXnciJ7Sz3wZ2NT8CPyAMsKauD0nPbtUVjU=
+			POAjlGxvwitpnTsdPw0uGkBFIzS1y2yXyqhFZyXLdZQ=
 			</data>
 		</dict>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+/k6Zr8hA85/t2amzZgsCpyvCNv2Z0QpcU9BTbE4wd0=
+			g5RK+LWMcb65afY2+G4zAZJOBOBdO8wy7S6Gx3SMt5Y=
 			</data>
 		</dict>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mizCoxlWO99XtA9DWe5fKx4jaO9vhJra7KYk1f8RA/s=
+			A5rv+7lI/i5D9EkH3oQVcbiKbOKDWlp5/T720+TAKa4=
 			</data>
 		</dict>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+/k6Zr8hA85/t2amzZgsCpyvCNv2Z0QpcU9BTbE4wd0=
+			g5RK+LWMcb65afY2+G4zAZJOBOBdO8wy7S6Gx3SMt5Y=
 			</data>
 		</dict>
 		<key>Modules/PingOneVerify.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y9F/sbIqtA30RnUQ6x4fcBBV3SeKhn0h/hphaNheGGw=
+			MC4rN9SpaUffjmDZ/Xlyiclo6wvOwZQ4KFqKhzjw8FM=
 			</data>
 		</dict>
 		<key>Modules/PingOneVerify.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ImRNvfcJNXnciJ7Sz3wZ2NT8CPyAMsKauD0nPbtUVjU=
+			POAjlGxvwitpnTsdPw0uGkBFIzS1y2yXyqhFZyXLdZQ=
 			</data>
 		</dict>
 		<key>Modules/PingOneVerify.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BJuecpAYd8S9PWj8+SoFHbjr+BobYFGH98G37d9y92o=
+			1nsh7CNPg9V3uOrSk3WTbC2H5GQEDezjfN+/nRhX9pI=
 			</data>
 		</dict>
 		<key>Modules/PingOneVerify.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+t343tWy+W+XmIA+F9bX195Tx7//ePva5G/vGQ83tfk=
+			pSlSPy77rg6/0jUr7jw841tfgfOBTdnO7ID3y6yqqGE=
 			</data>
 		</dict>
 		<key>Modules/PingOneVerify.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BJuecpAYd8S9PWj8+SoFHbjr+BobYFGH98G37d9y92o=
+			1nsh7CNPg9V3uOrSk3WTbC2H5GQEDezjfN+/nRhX9pI=
 			</data>
 		</dict>
 		<key>Modules/PingOneVerify.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HK/0R74L4WlcAdVbn8xCVf5rXwfZRFBWXrGIapphBVc=
+			BOSUcFXLm3AmD3hLcvDWJbMSXZbyZisUpSfWbrHSF08=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LuSB9rRWrZb8TO1wf3Mb7WiKowNa9fMkQ5ohuTyEMvw=
+			NFks9SPzabbgkHeiT8IH8MbL1gz1xuF+VRK5zMEY/Xs=
 			</data>
 		</dict>
 		<key>license.key</key>

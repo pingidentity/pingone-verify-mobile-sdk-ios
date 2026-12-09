@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		2X+R2s2WKu/g73wB75iLDbptNGg=
+		pDq1R9+3nr7tT0KIKIa9ElFYwDA=
 		</data>
 		<key>Model_02957b97.strop</key>
 		<data>
@@ -90,23 +90,23 @@
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		akDbuvsH11hIS1GZly0+L5BxcYs=
+		V5v3mg/1K678ZcSjYk/zFz6Frjc=
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		ojttMEZ528sH6qTaSfjzjYoH/xs=
+		D+WX/G80NUVg4ES1UARPsclj5Ls=
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		AnvcfJBb75yfB5SG8a2YzEeTjww=
+		UuDgobWLqPOfBdKhLtG3OkIuJPQ=
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		ojttMEZ528sH6qTaSfjzjYoH/xs=
+		D+WX/G80NUVg4ES1UARPsclj5Ls=
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		Vhou9n//ii8CpDGF/G9c26z1tho=
+		/eqHYAtjoBNpy5UJkLmdCBDTGjc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -275,35 +275,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JmHenIan26jeYNCCpMd+r7pJj4Eow6aslD4F8Q7DCGY=
+			KpAEL+iwNXh759LZ36odoUcI8vQBSFwDopl0sz4sH8w=
 			</data>
 		</dict>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TkP3rjtEe/YQyuYsEbA2Ljs0bIFx9xeS/CkOM1VLQDg=
+			G/+KtC30L/p0Pwa7bWlTFFFNoKFjg1niqSmiAwTBWJc=
 			</data>
 		</dict>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yig7yOFYX47Sb1zgibzjY4Tz8Xk8PLfuw7HidPFKPI8=
+			KUsVTL5xhEKbq8zfpokUHwxh7bSTL68ijRHxI8zlbtw=
 			</data>
 		</dict>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TkP3rjtEe/YQyuYsEbA2Ljs0bIFx9xeS/CkOM1VLQDg=
+			G/+KtC30L/p0Pwa7bWlTFFFNoKFjg1niqSmiAwTBWJc=
 			</data>
 		</dict>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Zj1127q4E4c8TpjOgIYTzqmyqhMg2wmAPhmvf8l8i08=
+			RqHh78ZyYkfQZ+kWfsIUqfkMWSrq4l5w2nkDcpqSO8U=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
