@@ -135,6 +135,36 @@ Override any string by replacing its value in `PingOneVerifyLocalizable.strings`
 
 ---
 
+## Error codes
+
+`coordinator(_:didFailWith:)` delivers a `DocumentSubmissionError` whose `getErrorCode()` is a stable, machine-readable string. Switch on these codes in custom UI; `getErrorMessage()` is for logging/display only and may change.
+
+| Scenario | iOS error code | Message |
+|----------|---------------|---------|
+| Generic transaction / server error | `tx_failed` | `Transaction Error: <server message>` |
+| Generic invalid server response | `tx_failed` | generally uses the server error message |
+| Transaction initiation fails | `cannot_init_tx` | underlying error description |
+| OTP session does not activate during polling | `otp_session_timeout` | `OTP session did not become active after polling` |
+| Document type is missing | `missing_doc_type` | `Missing Document Type` |
+| Document key map is invalid | `invalid_key_for_doc` | includes document type and key version |
+| OTP destination is missing | `missing_otp_destination` | `Missing OTP Destination for <type>` |
+| OTP value is missing | `missing_otp` | `One Time Passcode Missing` |
+| Document-collection timer expires | `doc_timeout` | `Document Submission Time has expired` |
+| OTP submission or validation issue | Invalid-code result is reported through the OTP result callback (`coordinator(_:didSubmitOtp:)` with `false`); `failedOtp` is defined but has no active callback mapping | — |
+| Capture operation fails | `ID_CAPTURE_ERROR`, `SELFIE_CAPTURE_ERROR`, or `NFC_CAPTURE_ERROR` | `Document Capture Error: <description>` |
+| Capture provider or dependency unavailable | `MISSING_ID_CAPTURE_PROVIDER`, `MISSING_SELFIE_PROVIDER`, `MISSING_NFC_PROVIDER`, or `MISSING_GEOLOCATION_PROVIDER` | provider-specific guidance |
+| Capture settings or result invalid | `MISSING_ID_CAPTURE_SETTINGS`, `MISSING_NFC_CAPTURE_SETTINGS`, `NFC_PAYLOAD_ERROR`, or `ID_CAPTURE_MISSING_FRONT` | capture-specific message |
+| Other submission or polling request fails | `error_during_submission` or `polling_error` | underlying error description |
+| Location permission denied | No local callback code — the SDK sends a `GEOLOCATION_PERMISSION_DENIED` payload to the service | — |
+| S3 upload fails | `error_during_submission` for a transport failure, or `tx_failed` for a transaction error response | underlying error or server message |
+| Skipping a document fails | `cannot_init_tx` | underlying error description |
+| No documents remain to submit | `noDocumentToSubmitError` is defined but has no active runtime mapping | — |
+| User cancels capture or transaction | `SELFIE_CAPTURE_CANCELLED` for selfie cancellation; `userCanceledError` is defined but has no active callback mapping | — |
+| Session generation fails | `generate_session_failed` | transaction or network error description |
+| Cannot determine next document or update submission status | No iOS code — `next_doc_error` / `update_failed` are Android-specific | — |
+
+---
+
 ## Migration Guide
 
 You can refer to the [migration guide](MIGRATION.md).

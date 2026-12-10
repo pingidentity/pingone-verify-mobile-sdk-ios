@@ -1553,17 +1553,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -2753,6 +2753,13 @@
             "conformances": [
               {
                 "kind": "Conformance",
+                "name": "CodingKey",
+                "printedName": "CodingKey",
+                "usr": "s:s9CodingKeyP",
+                "mangledName": "$ss9CodingKeyP"
+              },
+              {
+                "kind": "Conformance",
                 "name": "Copyable",
                 "printedName": "Copyable",
                 "usr": "s:s8CopyableP",
@@ -2764,13 +2771,6 @@
                 "printedName": "Escapable",
                 "usr": "s:s9EscapableP",
                 "mangledName": "$ss9EscapableP"
-              },
-              {
-                "kind": "Conformance",
-                "name": "Equatable",
-                "printedName": "Equatable",
-                "usr": "s:SQ",
-                "mangledName": "$sSQ"
               },
               {
                 "kind": "Conformance",
@@ -2803,13 +2803,6 @@
               },
               {
                 "kind": "Conformance",
-                "name": "CodingKey",
-                "printedName": "CodingKey",
-                "usr": "s:s9CodingKeyP",
-                "mangledName": "$ss9CodingKeyP"
-              },
-              {
-                "kind": "Conformance",
                 "name": "CustomDebugStringConvertible",
                 "printedName": "CustomDebugStringConvertible",
                 "usr": "s:s28CustomDebugStringConvertibleP",
@@ -2828,6 +2821,13 @@
                 "printedName": "Sendable",
                 "usr": "s:s8SendableP",
                 "mangledName": "$ss8SendableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
               },
               {
                 "kind": "Conformance",
@@ -3033,13 +3033,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
@@ -3117,6 +3110,13 @@
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -5027,17 +5027,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -5325,17 +5325,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -5947,6 +5947,13 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "LocalizedError",
+            "printedName": "LocalizedError",
+            "usr": "s:10Foundation14LocalizedErrorP",
+            "mangledName": "$s10Foundation14LocalizedErrorP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
@@ -5954,10 +5961,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -5965,6 +5972,13 @@
             "printedName": "Error",
             "usr": "s:s5ErrorP",
             "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -5979,20 +5993,6 @@
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "LocalizedError",
-            "printedName": "LocalizedError",
-            "usr": "s:10Foundation14LocalizedErrorP",
-            "mangledName": "$s10Foundation14LocalizedErrorP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           }
         ]
       },
@@ -6388,13 +6388,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -6406,6 +6399,13 @@
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -6579,17 +6579,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
             "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -7266,6 +7266,93 @@
           },
           {
             "kind": "Var",
+            "name": "redactionMode",
+            "printedName": "redactionMode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CaptureRedactionMode",
+                "printedName": "NeoInterfaces.CaptureRedactionMode",
+                "usr": "s:13NeoInterfaces20CaptureRedactionModeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13NeoInterfaces23DocumentCaptureSettingsC13redactionModeAA0d9RedactionG0Ovp",
+            "mangledName": "$s13NeoInterfaces23DocumentCaptureSettingsC13redactionModeAA0d9RedactionG0Ovp",
+            "moduleName": "NeoInterfaces",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptureRedactionMode",
+                    "printedName": "NeoInterfaces.CaptureRedactionMode",
+                    "usr": "s:13NeoInterfaces20CaptureRedactionModeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13NeoInterfaces23DocumentCaptureSettingsC13redactionModeAA0d9RedactionG0Ovg",
+                "mangledName": "$s13NeoInterfaces23DocumentCaptureSettingsC13redactionModeAA0d9RedactionG0Ovg",
+                "moduleName": "NeoInterfaces",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptureRedactionMode",
+                    "printedName": "NeoInterfaces.CaptureRedactionMode",
+                    "usr": "s:13NeoInterfaces20CaptureRedactionModeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13NeoInterfaces23DocumentCaptureSettingsC13redactionModeAA0d9RedactionG0Ovs",
+                "mangledName": "$s13NeoInterfaces23DocumentCaptureSettingsC13redactionModeAA0d9RedactionG0Ovs",
+                "moduleName": "NeoInterfaces",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13NeoInterfaces23DocumentCaptureSettingsC13redactionModeAA0d9RedactionG0OvM",
+                "mangledName": "$s13NeoInterfaces23DocumentCaptureSettingsC13redactionModeAA0d9RedactionG0OvM",
+                "moduleName": "NeoInterfaces",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "collectionOptions",
             "printedName": "collectionOptions",
             "children": [
@@ -7648,7 +7735,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(documentType:optional:isAuthflow:isRetry:payloadSize:collectionOptions:collectionSessions:themeColors:)",
+            "printedName": "init(documentType:optional:isAuthflow:isRetry:payloadSize:redactionMode:collectionOptions:collectionSessions:themeColors:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -7689,6 +7776,13 @@
                 "printedName": "NeoInterfaces.PayloadSize",
                 "hasDefaultArg": true,
                 "usr": "s:13NeoInterfaces11PayloadSizeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CaptureRedactionMode",
+                "printedName": "NeoInterfaces.CaptureRedactionMode",
+                "hasDefaultArg": true,
+                "usr": "s:13NeoInterfaces20CaptureRedactionModeO"
               },
               {
                 "kind": "TypeNominal",
@@ -7753,8 +7847,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:13NeoInterfaces23DocumentCaptureSettingsC12documentType8optional10isAuthflow0I5Retry11payloadSize17collectionOptions0N8Sessions11themeColorsAcA0C5ClassO_S3bAA07PayloadM0OSayAA0D16CollectionOptionVGSgSayAA0dU7SessionVGSgAA0d5ThemeR0VSgtcfc",
-            "mangledName": "$s13NeoInterfaces23DocumentCaptureSettingsC12documentType8optional10isAuthflow0I5Retry11payloadSize17collectionOptions0N8Sessions11themeColorsAcA0C5ClassO_S3bAA07PayloadM0OSayAA0D16CollectionOptionVGSgSayAA0dU7SessionVGSgAA0d5ThemeR0VSgtcfc",
+            "usr": "s:13NeoInterfaces23DocumentCaptureSettingsC12documentType8optional10isAuthflow0I5Retry11payloadSize13redactionMode17collectionOptions0P8Sessions11themeColorsAcA0C5ClassO_S3bAA07PayloadM0OAA0d9RedactionO0OSayAA0D16CollectionOptionVGSgSayAA0dX7SessionVGSgAA0d5ThemeT0VSgtcfc",
+            "mangledName": "$s13NeoInterfaces23DocumentCaptureSettingsC12documentType8optional10isAuthflow0I5Retry11payloadSize13redactionMode17collectionOptions0P8Sessions11themeColorsAcA0C5ClassO_S3bAA07PayloadM0OAA0d9RedactionO0OSayAA0D16CollectionOptionVGSgSayAA0dX7SessionVGSgAA0d5ThemeT0VSgtcfc",
             "moduleName": "NeoInterfaces",
             "declAttributes": [
               "AccessControl"
@@ -7785,6 +7879,236 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "NeoInterfaces",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CaptureRedactionMode",
+        "printedName": "CaptureRedactionMode",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "none",
+            "printedName": "none",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(NeoInterfaces.CaptureRedactionMode.Type) -> NeoInterfaces.CaptureRedactionMode",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptureRedactionMode",
+                    "printedName": "NeoInterfaces.CaptureRedactionMode",
+                    "usr": "s:13NeoInterfaces20CaptureRedactionModeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "NeoInterfaces.CaptureRedactionMode.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptureRedactionMode",
+                        "printedName": "NeoInterfaces.CaptureRedactionMode",
+                        "usr": "s:13NeoInterfaces20CaptureRedactionModeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13NeoInterfaces20CaptureRedactionModeO4noneyA2CmF",
+            "mangledName": "$s13NeoInterfaces20CaptureRedactionModeO4noneyA2CmF",
+            "moduleName": "NeoInterfaces",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "vendorDefault",
+            "printedName": "vendorDefault",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(NeoInterfaces.CaptureRedactionMode.Type) -> NeoInterfaces.CaptureRedactionMode",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptureRedactionMode",
+                    "printedName": "NeoInterfaces.CaptureRedactionMode",
+                    "usr": "s:13NeoInterfaces20CaptureRedactionModeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "NeoInterfaces.CaptureRedactionMode.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptureRedactionMode",
+                        "printedName": "NeoInterfaces.CaptureRedactionMode",
+                        "usr": "s:13NeoInterfaces20CaptureRedactionModeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13NeoInterfaces20CaptureRedactionModeO13vendorDefaultyA2CmF",
+            "mangledName": "$s13NeoInterfaces20CaptureRedactionModeO13vendorDefaultyA2CmF",
+            "moduleName": "NeoInterfaces",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "NeoInterfaces.CaptureRedactionMode?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptureRedactionMode",
+                    "printedName": "NeoInterfaces.CaptureRedactionMode",
+                    "usr": "s:13NeoInterfaces20CaptureRedactionModeO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13NeoInterfaces20CaptureRedactionModeO8rawValueACSgSi_tcfc",
+            "mangledName": "$s13NeoInterfaces20CaptureRedactionModeO8rawValueACSgSi_tcfc",
+            "moduleName": "NeoInterfaces",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13NeoInterfaces20CaptureRedactionModeO8rawValueSivp",
+            "mangledName": "$s13NeoInterfaces20CaptureRedactionModeO8rawValueSivp",
+            "moduleName": "NeoInterfaces",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13NeoInterfaces20CaptureRedactionModeO8rawValueSivg",
+                "mangledName": "$s13NeoInterfaces20CaptureRedactionModeO8rawValueSivg",
+                "moduleName": "NeoInterfaces",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:13NeoInterfaces20CaptureRedactionModeO",
+        "mangledName": "$s13NeoInterfaces20CaptureRedactionModeO",
+        "moduleName": "NeoInterfaces",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
           }
         ]
       },
@@ -11548,438 +11872,452 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
       "kind": "StringLiteral",
       "offset": 447,
       "length": 8,
       "value": "\"selfie\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
       "kind": "StringLiteral",
       "offset": 515,
       "length": 15,
       "value": "\"driverLicense\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
       "kind": "StringLiteral",
       "offset": 576,
       "length": 10,
       "value": "\"passport\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
       "kind": "StringLiteral",
       "offset": 647,
       "length": 14,
       "value": "\"passportCard\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
       "kind": "StringLiteral",
       "offset": 736,
       "length": 14,
       "value": "\"governmentId\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
       "kind": "StringLiteral",
       "offset": 820,
       "length": 7,
       "value": "\"email\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
       "kind": "StringLiteral",
       "offset": 896,
       "length": 7,
       "value": "\"phone\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
       "kind": "StringLiteral",
       "offset": 959,
       "length": 5,
       "value": "\"otp\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
       "kind": "StringLiteral",
       "offset": 1038,
       "length": 7,
       "value": "\"other\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
       "kind": "StringLiteral",
       "offset": 1112,
       "length": 12,
       "value": "\"credential\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
       "kind": "StringLiteral",
       "offset": 1181,
       "length": 13,
       "value": "\"geolocation\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentClass.swift",
       "kind": "StringLiteral",
       "offset": 1215,
       "length": 5,
       "value": "\"nfc\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 513,
       "length": 6,
       "value": "\"type\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 633,
       "length": 9,
       "value": "\"otpType\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 779,
       "length": 12,
       "value": "\"frontImage\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 894,
       "length": 11,
       "value": "\"backImage\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 990,
       "length": 9,
       "value": "\"barcode\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 1089,
       "length": 9,
       "value": "\"mrzData\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 1228,
       "length": 17,
       "value": "\"mrzDocumentCode\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 1412,
       "length": 17,
       "value": "\"mrzDocumentType\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 1531,
       "length": 11,
       "value": "\"firstName\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 1610,
       "length": 12,
       "value": "\"middleName\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 1695,
       "length": 10,
       "value": "\"lastName\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 1796,
       "length": 10,
       "value": "\"fullName\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 1921,
       "length": 20,
       "value": "\"additionalNameInfo\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 2048,
       "length": 15,
       "value": "\"localizedName\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 2165,
       "length": 13,
       "value": "\"fathersName\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 2280,
       "length": 13,
       "value": "\"mothersName\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 2408,
       "length": 9,
       "value": "\"address\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 2504,
       "length": 15,
       "value": "\"addressStreet\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 2602,
       "length": 13,
       "value": "\"addressCity\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 2712,
       "length": 14,
       "value": "\"addressState\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 2819,
       "length": 12,
       "value": "\"addressZip\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 2940,
       "length": 9,
       "value": "\"country\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 3071,
       "length": 32,
       "value": "\"additional_address_information\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 3237,
       "length": 41,
       "value": "\"additional_optional_address_information\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 3399,
       "length": 5,
       "value": "\"sex\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 3517,
       "length": 13,
       "value": "\"dateOfBirth\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 3631,
       "length": 14,
       "value": "\"placeOfBirth\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 3740,
       "length": 13,
       "value": "\"nationality\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 3842,
       "length": 15,
       "value": "\"maritalStatus\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 3951,
       "length": 6,
       "value": "\"race\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 4050,
       "length": 10,
       "value": "\"religion\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 4178,
       "length": 19,
       "value": "\"residentialStatus\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 4350,
       "length": 16,
       "value": "\"documentNumber\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 4496,
       "length": 26,
       "value": "\"documentAdditionalNumber\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 4651,
       "length": 34,
       "value": "\"documentOptionalAdditionalNumber\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 4785,
       "length": 18,
       "value": "\"personalIdNumber\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 4872,
       "length": 13,
       "value": "\"dateOfIssue\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 4952,
       "length": 14,
       "value": "\"dateOfExpiry\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 5086,
       "length": 18,
       "value": "\"issuingAuthority\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 5220,
       "length": 10,
       "value": "\"employer\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 5325,
       "length": 12,
       "value": "\"profession\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 5485,
       "length": 9,
       "value": "\"ocrData\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 5602,
       "length": 14,
       "value": "\"ocrDataFront\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 5722,
       "length": 13,
       "value": "\"ocrDataBack\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/DocumentKeys.swift",
       "kind": "StringLiteral",
       "offset": 5858,
       "length": 12,
       "value": "\"iadPayload\""
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/PayloadSize.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/PayloadSize.swift",
       "kind": "IntegerLiteral",
       "offset": 468,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Types\/PayloadSize.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/PayloadSize.swift",
       "kind": "IntegerLiteral",
       "offset": 555,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Contracts\/DocumentCaptureSettings.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Contracts\/DocumentCaptureSettings.swift",
       "kind": "BooleanLiteral",
-      "offset": 1660,
+      "offset": 2038,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Contracts\/DocumentCaptureSettings.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Contracts\/DocumentCaptureSettings.swift",
       "kind": "BooleanLiteral",
-      "offset": 1702,
+      "offset": 2080,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/amahuri\/Desktop\/Ping_Verify\/idv_sdk_ios\/NeoInterfaces\/Contracts\/DocumentCaptureSettings.swift",
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Contracts\/DocumentCaptureSettings.swift",
       "kind": "BooleanLiteral",
-      "offset": 1741,
+      "offset": 2119,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/CaptureRedactionMode.swift",
+      "kind": "IntegerLiteral",
+      "offset": 845,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/kdevipriya\/dev\/Migration\/idv_sdk_ios\/NeoInterfaces\/Types\/CaptureRedactionMode.swift",
+      "kind": "IntegerLiteral",
+      "offset": 996,
+      "length": 1,
+      "value": "1"
     }
   ]
 }

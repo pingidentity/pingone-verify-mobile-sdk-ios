@@ -10,47 +10,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		kBBTeHuVRtosjgVIjuPvmImNK00=
+		0Rb1XtJrlb5V+Akb9D6uInLi0mg=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		SMaIerJP6w76QB1kwAyS3JWV59k=
+		p04bo51buCe8mg+ghVc+cyfBBfo=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		RE3zB8g6twGJQCobNok8XjRHTLI=
+		Aw3hB55k2DVHUmQOA6wmveZvqyQ=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ZN0oE/RHc1+H7g/PdTv1/aW1hPU=
+		e1rjlIFBD6gMs0kYAPdZco2DIX8=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		RE3zB8g6twGJQCobNok8XjRHTLI=
+		Aw3hB55k2DVHUmQOA6wmveZvqyQ=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		291vba6U9MivaLGOh9Ex0BC+a1A=
+		+xkTOLR6ZOtDpJp/AmWMvnd/2ZI=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		SMaIerJP6w76QB1kwAyS3JWV59k=
+		p04bo51buCe8mg+ghVc+cyfBBfo=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		XVjH/Jf/NqBfUkD0DjfuXIfa8KM=
+		ZWoEPbUQ/OSfY48oRIxAm6CYzUw=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		eKZN9vLCD1d+54AkdKlMveaY6j8=
+		NagUS66wUnLsP8dYAlFFkZYHccY=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		XVjH/Jf/NqBfUkD0DjfuXIfa8KM=
+		ZWoEPbUQ/OSfY48oRIxAm6CYzUw=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		tOe4X9dZeiR/fn25kV6UiynSIG8=
+		oDdyyMn8X8s4/VB3uPIzUbexkcI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,70 +70,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5cfbcbAW/40DhfSFg/AauvKWzTZkh/4mY42hukP1DRI=
+			1eXT5ORHgmx8mkCYlNWJ3UnDNZxH1lPNV/G9O41w/kM=
 			</data>
 		</dict>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			H1aDMGTvhk57HlwKiH+CPXax26ZW0bhNSAyzt/5ecBM=
+			5g7daG8AEx/+7Yddpb2fDNOkYT1Ahs4tHmpJun1WxOE=
 			</data>
 		</dict>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			at9m7BeGs/f51en/UqucrN8Ti1SsDjCIg8h3NIFuilU=
+			ZAMA+LBaWiOYNzRCaX9C6mKPtxwh2GmF3iECuHIteb4=
 			</data>
 		</dict>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			H1aDMGTvhk57HlwKiH+CPXax26ZW0bhNSAyzt/5ecBM=
+			5g7daG8AEx/+7Yddpb2fDNOkYT1Ahs4tHmpJun1WxOE=
 			</data>
 		</dict>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9V4OIAwseTv4bft9cmqMKOOmFAyUMaYPIK8eJ1cFMag=
+			2d8l3UF8+ChiB3Rl1CW/hnr/i+s0xYHaLaFSs7K+moQ=
 			</data>
 		</dict>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5cfbcbAW/40DhfSFg/AauvKWzTZkh/4mY42hukP1DRI=
+			1eXT5ORHgmx8mkCYlNWJ3UnDNZxH1lPNV/G9O41w/kM=
 			</data>
 		</dict>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			f4i7+jDGAQtV1xXhR5+nDRMN6/KyfFFqBnxtOBsjqLk=
+			SZ3nWQzx3nTfC7ObDTdZORkGpc6vXJ6Om2fl0Lm3OD8=
 			</data>
 		</dict>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			olaNOs8TDlFtJc1mg0SG5gmBfrs4Fjq+9skC4k0dMAU=
+			Ci6tNBWAdygduySgEOA+V1h9t8c5XLnMMY1MOkWSZww=
 			</data>
 		</dict>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			f4i7+jDGAQtV1xXhR5+nDRMN6/KyfFFqBnxtOBsjqLk=
+			SZ3nWQzx3nTfC7ObDTdZORkGpc6vXJ6Om2fl0Lm3OD8=
 			</data>
 		</dict>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HGaM7oIugxMdKHlQQXxf7pZxN008UV4nDdhusHqxhGQ=
+			xcBnZ6Flw7Al1C1pwEedXBkQfxzwWbh5ONU9LNQz2Pw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

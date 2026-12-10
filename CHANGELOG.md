@@ -1,5 +1,13 @@
 # Changelog
 
+## v4.3.2 - December 7th, 2026
+
+### Added
+- Updated the README with Native SDK error codes.
+
+### Fixed
+- Improved BlinkID Usage for masking and unmasking of Singapore (SG) documents.
+
 ## v4.3.1 - November 5th, 2026
 
 ### Added

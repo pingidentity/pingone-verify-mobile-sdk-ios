@@ -10,27 +10,27 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		7Mxs7t7/ydcoDTL1P1mFXxevgNs=
+		khzAtowLdg7LqOI2/rvXwo8jcaw=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		SMaIerJP6w76QB1kwAyS3JWV59k=
+		p04bo51buCe8mg+ghVc+cyfBBfo=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		nt1DL/qjirZWMv1iJa7+gdaxCkE=
+		lZX0olKWLo9eeDGnX1A2UrsiSYs=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		ksqos1e+SiBtURKpJBL6r7WnQz8=
+		Ke5LGSfsbQB8mKNHcCmZoAnekzk=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		nt1DL/qjirZWMv1iJa7+gdaxCkE=
+		lZX0olKWLo9eeDGnX1A2UrsiSYs=
 		</data>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		GYOI9tvIJzDjHUFLvKfkWd5HYpE=
+		q5DMsUs57JbFQ7EpGAnJavaT9M8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -50,35 +50,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5cfbcbAW/40DhfSFg/AauvKWzTZkh/4mY42hukP1DRI=
+			1eXT5ORHgmx8mkCYlNWJ3UnDNZxH1lPNV/G9O41w/kM=
 			</data>
 		</dict>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8oqTMUFPGifSiNkrkDF8L9YtU3ZQ0ScCTe6SCtp7N1I=
+			T/zptBicS/rgGL8toghVuhq4iEvE7gM05EGd3L4Zn9M=
 			</data>
 		</dict>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DoJnA+aJgaUe7HqPBWq+lulZWjgejdfe/JgbK3oE28s=
+			p2Lu2LPLAGsASNJiMPZeHTK2Eij7jjxMD4R2fQphKM0=
 			</data>
 		</dict>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8oqTMUFPGifSiNkrkDF8L9YtU3ZQ0ScCTe6SCtp7N1I=
+			T/zptBicS/rgGL8toghVuhq4iEvE7gM05EGd3L4Zn9M=
 			</data>
 		</dict>
 		<key>Modules/SelfieCaptureProvider.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0Th98nXn+v/0l57Smfrugxsfh4qWePhuX5WYjbh8z/Y=
+			VfqfkDEzQF0DS60y+aZEzB5dTmGKaYLMgiNV8jHBg9o=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

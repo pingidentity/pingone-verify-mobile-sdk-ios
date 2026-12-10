@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		6Mv1Q5pBEih6t8TGYFzvT+dQ8bI=
+		KrChGdMXmSB2PBW/9LYmQU7E6ao=
 		</data>
 		<key>Model_02957b97.strop</key>
 		<data>
@@ -90,43 +90,43 @@
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		akDbuvsH11hIS1GZly0+L5BxcYs=
+		V5v3mg/1K678ZcSjYk/zFz6Frjc=
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Vi2hva79PWL37XiUfeKFWJidQKo=
+		jPjJto3VngTnEAEkfoqCIpZZKn0=
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ktJrKcuaWWDtqipUXavcUQntweE=
+		XZNzn59N+NmiC86ZYlamVssk0hw=
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Vi2hva79PWL37XiUfeKFWJidQKo=
+		jPjJto3VngTnEAEkfoqCIpZZKn0=
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		pLWxKrwBCnQU1yJ3cYGkFXy609U=
+		5MrmeNBmCy6zqhqk0/WGYvngU+Y=
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		akDbuvsH11hIS1GZly0+L5BxcYs=
+		V5v3mg/1K678ZcSjYk/zFz6Frjc=
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		/+at1JETAI8f2VSzT2oNYZ+RQKU=
+		PFHceRgD+2eopJ4/xAh51RtmI3o=
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		B1B+RT+PW7Fzq/z1j6IfWBTWN9A=
+		VDkZY0rDVTHuEhKpHRfvW0wfDL4=
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		/+at1JETAI8f2VSzT2oNYZ+RQKU=
+		PFHceRgD+2eopJ4/xAh51RtmI3o=
 		</data>
 		<key>Modules/IdCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		4ten+ToBfBCSbarpW6Vknm0B/EA=
+		EfG0fvwqrvgoCcbROPeT3U0wybc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -295,70 +295,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JmHenIan26jeYNCCpMd+r7pJj4Eow6aslD4F8Q7DCGY=
+			KpAEL+iwNXh759LZ36odoUcI8vQBSFwDopl0sz4sH8w=
 			</data>
 		</dict>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ejAO26B8Pxl62zssOHI5uLbk9q7gFGcEfQ9K38ISWbA=
+			6sUJVapvGK9wrWwFGgSy+Fs3mJP8l0pgKB8Rn2PimuY=
 			</data>
 		</dict>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9eF8l/OsK3R6bZzxnFp01syZYn9OFFbkQJVh8LLJNBU=
+			0a45iphyrYp1ryKuTue0mwvu/focX0KbWtUg4eIxxv8=
 			</data>
 		</dict>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ejAO26B8Pxl62zssOHI5uLbk9q7gFGcEfQ9K38ISWbA=
+			6sUJVapvGK9wrWwFGgSy+Fs3mJP8l0pgKB8Rn2PimuY=
 			</data>
 		</dict>
 		<key>Modules/IdCaptureProvider.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			uk2zjaA+tt5NwkLE/9CoBZh1xmd+KCfdXxWawofRvII=
+			Rv35Bm6kJSNV+b0TpiPn66iuk/1Rdxrq1GdWM/7M4pg=
 			</data>
 		</dict>
 		<key>Modules/IdCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JmHenIan26jeYNCCpMd+r7pJj4Eow6aslD4F8Q7DCGY=
+			KpAEL+iwNXh759LZ36odoUcI8vQBSFwDopl0sz4sH8w=
 			</data>
 		</dict>
 		<key>Modules/IdCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1gcTxSLI39NjfTSIVs0zAfOEvssVYDW5CqEk/6Xm5co=
+			9VRY5SlgVUb1saENp2AOND65vVYJbfVm6tkFV4jhz3I=
 			</data>
 		</dict>
 		<key>Modules/IdCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NLEJvnorUYBwpSl5SrmTTmYkQa8+kgEOC2MwOxza/F0=
+			dOn41alBOA0xShoGsrDoXZ8c2PHuMbtHT4ywNgt33S8=
 			</data>
 		</dict>
 		<key>Modules/IdCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1gcTxSLI39NjfTSIVs0zAfOEvssVYDW5CqEk/6Xm5co=
+			9VRY5SlgVUb1saENp2AOND65vVYJbfVm6tkFV4jhz3I=
 			</data>
 		</dict>
 		<key>Modules/IdCaptureProvider.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mDUkwnbnMyy1sVZOBcraRB2ELmV2ajndm0uIk4UcnEk=
+			5ckqVXAPykl8UCtxFUyjU6J/Tl5iTq8sHd0E6x18be4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
