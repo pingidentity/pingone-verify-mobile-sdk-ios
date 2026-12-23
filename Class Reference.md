@@ -207,6 +207,15 @@ Defined in `NeoInterfaces` (`NeoInterfaces/Types/CaptureThemeColors.swift`). Gen
 | `secondaryButtonTextColor` | `let secondaryButtonTextColor: UIColor?` | Secondary button text colour. |
 | `secondaryButtonBorderColor` | `let secondaryButtonBorderColor: UIColor?` | Secondary button border colour. |
 
+### `CaptureRedactionMode`
+
+Defined in `NeoInterfaces`. Controls BlinkID's redaction (masking) of captured ID document images and fields through `DocumentCaptureSettings.redactionMode`.
+
+| Case | Description |
+|------|-------------|
+| `none` | Disables BlinkID redaction so the unmasked capture is used. This is the default. |
+| `vendorDefault` | Uses BlinkID's built-in per-document redaction defaults. Some document classes, including Singapore documents, can have masked image regions. Set this before launching ID capture to restore vendor masking. |
+
 ### `DocumentCaptureSettings`
 
 Common base **class** (`open class`, defined in `NeoInterfaces`) for every capture step. Concrete subtypes — `IdCaptureSettings`, `SelfieCaptureSettings`, `EmailCaptureSettings`, `PhoneCaptureSettings`, `OtpCaptureSettings`, `NfcCaptureSettings` — carry additional fields specific to their step. Geolocation steps do not have a dedicated subtype; they are constructed via the same factory's default case.
@@ -221,6 +230,7 @@ Common base **class** (`open class`, defined in `NeoInterfaces`) for every captu
 | `collectionOptions` | `var collectionOptions: [CaptureCollectionOption]?` | Capture options the user may choose from for this step, if any. |
 | `collectionSessions` | `var collectionSessions: [CaptureCollectionSession]?` | Sessions previously generated for options that required a prior generate-session call. |
 | `themeColors` | `var themeColors: CaptureThemeColors?` | Theme colours computed from the fetched app theme (see `CaptureThemeColors` below). `nil` until the app theme fetch completes. A generic field on the base class so any capture provider can read it; **`NfcCaptureProvider` is currently the only consumer** (it maps this onto ReadID's own colour roles). Mutate it before calling `captureNfc(from:settings:)` to override specific colours for that attempt — the SDK does not recompute this field once you pass the modified instance back in. |
+| `redactionMode` | `var redactionMode: CaptureRedactionMode` | Controls BlinkID masking for ID captures. Defaults to `.none`, which returns the unmasked capture. Set to `.vendorDefault` to restore BlinkID's built-in per-document masking. Apply the setting to the `DocumentCaptureSettings` instance passed to `captureGovernmentId(from:settings:)`; it is not used by other capture providers. |
 
 ### `OtpCaptureSettings` (conforms to `DocumentCaptureSettings`)
 
@@ -255,6 +265,18 @@ Countdown ticker owned by the SDK core; instances are exposed on `OtpCaptureSett
 | `remaining` | `TimeInterval` | Read-only current remaining seconds. |
 | `start(expiresAt:)` | `func start(expiresAt: String)` | Starts (or restarts) the ticker, counting down to the given UTC timestamp. Normally driven automatically by the SDK. |
 | `stop()` | `func stop()` | Stops the ticker. |
+
+### `DocumentSubmissionTimer` — session expiry countdown
+
+Singleton countdown for the whole document-collection session, owned by the SDK core. It is started automatically when document collection begins and drives the built-in UI's "Session expires in N min N sec" label. Custom UIs read `timeRemaining` and poll it on their own cadence (e.g. once per second) — see the README's *Session expiry timer (custom UI)* section for a full example.
+
+| Member | Type | Description |
+|--------|------|-------------|
+| `shared` | `static let` | Shared singleton. |
+| `timeRemaining` | `TimeInterval?` | Seconds left before session expiry, already net of the SDK's 30-second server-side safety margin. `nil` until document collection begins; ticks down once per second; treat `0` as the effective deadline. |
+| `updateTime()` | `func` | Re-derives `timeRemaining` from the server expiry timestamp. Call it when the app returns to the foreground (`UIApplication.willEnterForegroundNotification`) so the countdown stays accurate. |
+| `reset()` | `func` | Stops the countdown and clears its state. Called internally by the SDK when the transaction ends; custom UIs normally have no reason to call it. |
+| `TIME_EXPIRED_NOTIFICATION_CENTER_KEY` | `static let String` | Name of the notification posted once when the countdown reaches zero. At that point the SDK also delivers `coordinator(_:didFailWith:)` with the error code `"doc_timeout"`. |
 
 ### `AppThemeResponse`
 
