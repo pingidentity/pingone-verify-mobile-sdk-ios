@@ -30,8 +30,11 @@ DerivedData
 # dSYMs
 **/dSYMs/
 
-# Keep all signed xcframework resources, including .swiftdoc and simulator
-# .abi.json files. Omitting sealed resources invalidates vendor signatures.
+# Swift documentation metadata (not needed for compilation or distribution)
+**/*.swiftdoc
+
+# Simulator ABI JSON (only device slices are needed)
+**/*simulator*.abi.json
 
 # Override global gitignore — CodeResources must be tracked for xcframework code signing
 !**/_CodeSignature/CodeResources
